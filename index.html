@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BURLA420 STORE</title>
+
+<!-- FONT PREMIUM -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;800&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --bg:#0b0b0b;
+  --card:#141414;
+  --gold:#f5a623;
+  --text:#eaeaea;
+  --muted:#a1a1a1;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Montserrat', sans-serif;
+}
+
+body{
+  background: radial-gradient(circle at top, #1a1a1a, #0b0b0b 60%);
+  color:var(--text);
+  overflow-x:hidden;
+  scroll-behavior:smooth;
+}
+
+/* NAVBAR GLASS */
+nav{
+  position:sticky;
+  top:0;
+  z-index:1000;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:12px 22px;
+
+  background:rgba(10,10,10,0.6);
+  backdrop-filter: blur(12px);
+  border-bottom:1px solid rgba(255,255,255,0.05);
+}
+
+nav img{
+  width:150px;
+  border-radius:14px;
+  box-shadow:0 0 20px rgba(245,166,35,0.25);
+}
+
+nav button{
+  background:none;
+  border:none;
+  color:var(--gold);
+  font-weight:600;
+  cursor:pointer;
+  margin-left:15px;
+  transition:0.3s;
+}
+
+nav button:hover{
+  transform:translateY(-2px);
+  color:#fff;
+}
+
+/* HERO */
+.hero{
+  text-align:center;
+  padding:90px 20px;
+}
+
+.hero h1{
+  font-size:42px;
+  font-weight:800;
+  letter-spacing:1px;
+}
+
+.hero span{
+  color:var(--gold);
+}
+
+.hero p{
+  margin-top:10px;
+  color:var(--muted);
+}
+
+.btn{
+  margin-top:20px;
+  padding:12px 26px;
+  border:none;
+  border-radius:12px;
+  background:linear-gradient(135deg, var(--gold), #ffcc66);
+  font-weight:700;
+  cursor:pointer;
+  transition:0.3s;
+}
+
+.btn:hover{
+  transform:scale(1.05);
+  box-shadow:0 10px 25px rgba(245,166,35,0.3);
+}
+
+/* SEZIONI INFO */
+.info{
+  max-width:900px;
+  margin:auto;
+  line-height:1.7;
+  padding:40px 20px;
+  border-top:1px solid rgba(255,255,255,0.05);
+}
+
+.info h2{
+  color:var(--gold);
+  margin-bottom:15px;
+}
+
+.info h3{
+  margin-top:25px;
+  color:#fff;
+}
+
+.info p{
+  margin-top:8px;
+  color:var(--text);
+}
+
+/* GRID PRODOTTI */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(280px, 1fr));
+  gap:20px;
+  max-width:1100px;
+  margin:auto;
+  padding:40px 20px;
+}
+
+/* CARD PREMIUM */
+.card{
+  background:rgba(20,20,20,0.7);
+  backdrop-filter: blur(10px);
+  border:1px solid rgba(255,255,255,0.06);
+  border-radius:16px;
+  padding:18px;
+  transition:0.4s;
+}
+
+.card:hover{
+  transform:translateY(-6px);
+  box-shadow:0 20px 40px rgba(245,166,35,0.15);
+  border-color:rgba(245,166,35,0.3);
+}
+
+.card h3{
+  color:#fff;
+  margin-bottom:8px;
+  font-size:18px;
+}
+
+.price{
+  color:var(--gold);
+  font-weight:600;
+  font-size:14px;
+  margin-bottom:10px;
+}
+
+video{
+  width:100%;
+  border-radius:12px;
+  margin-top:10px;
+}
+
+.strain{
+  margin-top:10px;
+  font-size:13px;
+  color:var(--muted);
+}
+
+/* FOOTER */
+footer{
+  text-align:center;
+  padding:25px;
+  color:#666;
+  border-top:1px solid #222;
+  margin-top:40px;
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav>
+  <img src="https://i.imgur.com/JyrT8j9.jpeg" alt="logo">
+  <div>
+    <button onclick="document.getElementById('home').scrollIntoView({behavior:'smooth'})">HOME</button>
+    <button onclick="document.getElementById('info').scrollIntoView({behavior:'smooth'})">SERVIZI</button>
+    <button onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">PRODOTTI</button>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section id="home" class="hero">
+  <h1>WELCOME TO<br><span>BURLA420 STORE</span></h1>
+  <p>Vetrina esclusiva • Prodotti selezionati • Accesso privato</p>
+  <button class="btn" onclick="document.getElementById('products').scrollIntoView({behavior:'smooth'})">ENTRA NELLO SHOP</button>
+</section>
+
+<!-- INFO + SERVIZI + REGOLE -->
+<section id="info" class="info">
+  <h2>SERVIZI 🏆</h2>
+  <p>Dopo la verifica cliente e la selezione dei prodotti, puoi accedere ai nostri servizi:</p>
+
+  <h3>MEET UP 👥</h3>
+  <p>Viareggio • Torre del Lago • Pietrasanta • Lido di Camaiore • Massa Centro • Carrara Avenza • Milano Centro • Milano Ovest • Lucca</p>
+
+  <h3>DELIVERY 🚘</h3>
+  <p>Consegne disponibili in tutta Italia.<br>Ordini superiori a 1500€ → spedizione gratuita.</p>
+
+  <p>Max 1 persona per incontro • Pagamento preciso • Prenotazione 24h prima per ordini fuori zona</p>
+
+  <h2>REGOLE 🙌</h2>
+  <p>Verifica obbligatoria per nuovi clienti:<br>
+  • Selfie con documento fronte/retro<br>
+  • Profilo Instagram reale<br>
+  • Foto per ordini importanti<br>
+  Senza verifica non saranno fornite informazioni.</p>
+</section>
+
+<!-- PRODOTTI -->
+<section id="products">
+  <div class="grid">
+
+    <div class="card">
+      <h3>DOUBLE PLASMA STATIC 💎</h3>
+      <div class="price">10g 140€ • 50g 645€ • 100g 1150€ • 200g 2195€</div>
+      <video controls>
+        <source src="https://www.dropbox.com/scl/fi/uk5we1ayykifmt05ks5c5/signal-2026-02-16-115920-2.mp4?raw=1" type="video/mp4">
+      </video>
+      <video controls>
+        <source src="https://www.dropbox.com/scl/fi/8c4betrwaw88lovbzbrui/49b8953747024da9931e4df444874ef6.mp4?raw=1" type="video/mp4">
+      </video>
+      <div class="strain"><span>STRAIN:</span> San Fernando Valley • Mimosa x Cookies • Tutti Frutti x Barbara Bud • Cookies x Gelato 41</div>
+    </div>
+
+    <div class="card">
+      <h3>DRY WORK ++</h3>
+      <div class="price">10g 55€ • 50g 195€ • 100g 365€ • 500g 1450€</div>
+      <video controls>
+        <source src="https://www.dropbox.com/scl/fi/qra605tzw44c6pq0xt1w7/signal-2026-05-07-160127.mp4?raw=1" type="video/mp4">
+      </video>
+      <div class="strain"><span>STRAIN:</span> Selezione premium • Intensità 2+</div>
+    </div>
+
+    <div class="card">
+      <h3>CALI SPAIN</h3>
+      <div class="price">10g 45€ • 50g 375€ • 100g 695€ • 500g 3100€</div>
+      <video controls>
+        <source src="https://www.dropbox.com/scl/fi/ajekgedm3q3sjvozxfx0n/VID_20260430_103306_769.mp4?raw=1" type="video/mp4">
+      </video>
+      <video controls>
+        <source src="https://www.dropbox.com/scl/fi/pl78f6jrr2vwbnzq04cz9/signal-2026-04-07-01-13-50-130-1.mp4?raw=1" type="video/mp4">
+      </video>
+      <div class="strain"><span>STRAIN:</span> White Widow x Lemon Haze • Cookies Cream x Gelato • Neville's Haze x Kali Mist</div>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+© 2026 BURLA420 STORE
+</footer>
+
+</body>
+</html>
